@@ -21,7 +21,26 @@
 
 ## 2. 주요기능 API
 
-### 1. 송금하기 API
+### 1. 계좌정보조회 API
+- 설명 : 뱅킹서비스의 회원이 본인의 계좌정보를 조회하는 API입니다.
+
+- url : GET /members/{id}/accounts
+- 입력 : 
+
+|이름|타입|Description|필수여부|
+|---|---|---|---|
+
+- 출력 : 
+200 OK
+
+|이름|타입|Description|필수여부|
+|---|---|---|---|
+|accountInfos|List\<AccountInfo\>|AccountInfo={accountId, amount}|O|
+
+- 에러 : 
+1. 서버 오류 : 500 Internal Server Error / 서버 오류가 발생했습니다.
+
+### 2. 송금하기 API
 - 설명 : 뱅킹서비스의 회원이 친구에게 계좌이체를 요청하는 기능입니다. 
 
 - url : POST /trade
