@@ -50,7 +50,7 @@
 1. 아이디 중복 오류 : 409 Conflict / 입력하신 로그인 ID가 이미 존재합니다.
 2. 서버 오류 : 500 Internal Server Error / 서버 오류가 발생했습니다.
 
-### 2. 회원가입 API
+### 2. 친구등록 API
 - 설명 : 뱅킹서비스 회원이 다른 회원을 친구로 등록하는 API입니다.
 
 - url : POST /members/{id}/friends
@@ -70,4 +70,25 @@
 
 - 에러 : 
 1. 아이디 오류 : 404 Not Found / 입력하신 ID의 회원이 존재하지 않습니다.
+2. 서버 오류 : 500 Internal Server Error / 서버 오류가 발생했습니다.
+
+### 3. 친구목록조회 API
+- 설명 : 뱅킹서비스 회원이 등록한 친구 목록을 조회하는 API입니다.
+
+- url : GET /members/{id}/friends
+- 입력 : 
+
+|이름|타입|Description|필수여부|
+|---|---|---|---|
+|friendId|Long|친구ID; 입력시 해당 ID의 친구정보만 조회함.||
+
+- 출력 : 
+200 OK
+
+|이름|타입|Description|필수여부|
+|---|---|---|---|
+|friendInfos|List\<FriendInfo\>|FriendInfo = {friendId, nickname}|O|
+
+- 에러 : 
+1. 대상없음 : 404 Not Found / 회원의 친구목록이 존재하지 않습니다.
 2. 서버 오류 : 500 Internal Server Error / 서버 오류가 발생했습니다.
