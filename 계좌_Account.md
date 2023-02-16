@@ -6,7 +6,7 @@
 |순번|컬럼명|PK|FK|NotNull|타입|Auto Increment|Default|Description|
 |---|---|---|---|---|---|---|---|---|
 |1|ID|O||O|BIGINT|O||계좌 기본 ID값|
-|2|USER_ID|||O|VARCHAR(255)|||계좌 주인의 회원ID값|
+|2|USER_ID|||O|BIGINT|||계좌 주인의 회원ID값|
 |3|AMOUNT|||O|BIGINT||0|계좌의 잔액|
 
 ### ACCOUNT_HISTORY
