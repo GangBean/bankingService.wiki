@@ -12,9 +12,9 @@
 ### ACCOUNT_HISTORY
 |순번|컬럼명|PK|FK|NotNull|타입|Auto Increment|Default|Description|
 |---|---|---|---|---|---|---|---|---|
-|1|ACCOUNT_ID|O||O|BIGINT|O||계좌 기본 ID값|
-|2|TRADE_DATE||O|O|DATE|||거래일자(YYYYMMDD)|
-|3|SERIAL_NUMBER|||O|BIGINT|||순번값|
+|1|ACCOUNT_ID|O|O|O|BIGINT|O||계좌 기본 ID값|
+|2|TRADE_DATE|O||O|DATE|||거래일자(YYYYMMDD)|
+|3|SERIAL_NUMBER|O||O|BIGINT|||순번값|
 |4|TRADE_TIME|||O|DATE|||거래일시|
 |5|AMOUNT|||O|VARCHAR(255)||0|거래금액|
 |6|TRADE_TYPE|||O|VARCHAR|||거래유형(입금/출금)|
