@@ -17,7 +17,7 @@
 |3|SERIAL_NUMBER|O||O|BIGINT|||순번값|
 |4|TRADE_TIME|||O|DATE|||거래일시|
 |5|AMOUNT|||O|VARCHAR(255)||0|거래금액|
-|6|TRADE_TYPE|||O|VARCHAR|||거래유형(입금/출금)|
+|6|TRADE_TYPE|||O|ENUM|||거래유형(입금/출금)|
 
 ## 2. 주요기능 API
 
