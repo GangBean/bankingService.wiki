@@ -15,7 +15,7 @@
 |1|ACCOUNT_ID|O|O|O|BIGINT|O||계좌 기본 ID값|
 |2|SERIAL_NUMBER|O||O|BIGINT|||순번값|
 |3|TRADE_TIME|||O|TIMESTAMP|||거래일시|
-|4|AMOUNT|||O|VARCHAR(255)||0|거래금액|
+|4|AMOUNT|||O|BIGINT||0|거래금액|
 |5|TRADE_TYPE|||O|ENUM|||거래유형(입금/출금)|
 
 ## 2. 주요기능 API
