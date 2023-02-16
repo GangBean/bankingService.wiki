@@ -6,4 +6,4 @@
 
 # 프로젝트 ERD
 
-<img width="618" alt="image" src="https://user-images.githubusercontent.com/35794681/218945546-08015567-478d-4330-83b5-1485deae96c5.png">
+<img width="754" alt="image" src="https://user-images.githubusercontent.com/35794681/219229267-b183d772-1e07-4d1a-ab0d-3431c33eb075.png">
