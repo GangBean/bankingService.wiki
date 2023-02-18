@@ -5,14 +5,14 @@
 ### MEMBER
 |순번|컬럼명|PK|FK|NotNull|타입|Auto Increment|Default|Description|
 |---|---|---|---|---|---|---|---|---|
-|1|ID|O||O|BIGINT|O||회원 기본 ID값|
+|**1**|**ID**|**O**||**O**|**BIGINT**|**O**||**회원 기본 ID값**|
 |2|NAME|||O|VARCHAR(255)|||회원명|
 |3|LOGIN_ID|||O|VARCHAR(255)|||회원 로그인 ID|
 
 ### MEMBER_PASSWORD
 |순번|컬럼명|PK|FK|NotNull|타입|Auto Increment|Default|Description|
 |---|---|---|---|---|---|---|---|---|
-|1|ID|O||O|BIGINT|O||회원의 패스워드 기본 ID값|
+|**1**|**ID**|**O**||**O**|**BIGINT**|**O**||**회원의 패스워드 기본 ID값**|
 |2|USER_ID||O|O|BIGINT|||회원 ID|
 |3|SERIAL_NUMBER|||O|BIGINT|||순번값|
 |4|HASH_VALUE|||O|VARCHAR(255)|||패스워드 해시 변환값|
@@ -20,10 +20,10 @@
 ### FRIEND
 |순번|컬럼명|PK|FK|NotNull|타입|Auto Increment|Default|Description|
 |---|---|---|---|---|---|---|---|---|
-|1|USER_ID|O||O|BIGINT|O||회원의 기본 ID값|
-|2|SERIAL_NUMBER|||O|BIGINT|||순번값|
+|**1**|**ID**|**O**||**O**|**BIGINT**|**O**||**기본 ID값**|
+|2|USER_ID||O|O|BIGINT|||회원의 기본 ID값|
 |3|FRIEND_ID||O|O|BIGINT|||친구 ID|
-|4|NICKNAME|||O|VARCHAR(255)|||친구 별명|
+|4|NICKNAME||||VARCHAR(255)|||친구 별명|
 
 ## 2. 주요기능 API
 
