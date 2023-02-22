@@ -35,16 +35,18 @@
 
 |이름|타입|Description|필수여부|
 |---|---|---|---|
-|loginId|String|유저ID|O|
+|loginId|String|로그인ID|O|
 |password|String|비밀번호|O|
 |userName|String|유저명|O|
 
 - 출력 : 
-201 OK
+201 CREATED
 
 |이름|타입|Description|필수여부|
 |---|---|---|---|
-|userId|Long|생성된회원의 ID값|O|
+|id|Long|생성된회원의 ID값|O|
+|loginId|String|로그인ID||
+|userName|String|유저명||
 
 - 에러 : 
 1. 아이디 중복 오류 : 409 Conflict / 입력하신 로그인 ID가 이미 존재합니다.
@@ -62,7 +64,7 @@
 |nickname|String|친구별명||
 
 - 출력 : 
-201 OK
+201 CREATED
 
 |이름|타입|Description|필수여부|
 |---|---|---|---|
