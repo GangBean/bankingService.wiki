@@ -42,7 +42,7 @@
 ### 2. 송금하기 API
 - 설명 : 뱅킹서비스의 회원이 친구에게 계좌이체를 요청하는 기능입니다. 
 
-- url : POST /trade
+- url : POST /trades
 - 입력 : 
 
 |이름|타입|Description|필수여부|
